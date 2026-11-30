@@ -1,4 +1,4 @@
-## 📈 PortPilot visibility — 2026-11-29
+## 📈 PortPilot visibility — 2026-11-30
 
 **⭐ 14 stars** · 0 forks (7d +0, 30d +1)
 
