@@ -1,10 +1,10 @@
-## 📈 PortPilot visibility — 2026-12-08
+## 📈 PortPilot visibility — 2026-12-09
 
-**⭐ 14 stars** · 0 forks (7d +0, 30d +2)
+**⭐ 14 stars** · 0 forks (30d +2)
 
 | Metric | Last 7 days | Previous 7 days |
 |---|---:|---:|
-| PyPI downloads | 14 | 13 |
+| PyPI downloads | 10 | 14 |
 
 _Add a `TRAFFIC_TOKEN` secret to also record views, clones and referrers._
 
